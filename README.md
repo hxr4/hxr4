@@ -23,6 +23,8 @@ A macOS browser that shows running localhost servers on the new tab page. I dire
 
 ## `~/bench`
 
+**[Homelab notes](https://github.com/hxr4/hxr4/tree/main/homelab)** · What survives `exit`? I closed my SSH session to see whether the dashboard on my headless Debian box would still answer.
+
 **Linmon** is an early Rust library for Linux telemetry. I’m testing context-switch rates with synthetic counters. Two identical readings over a valid interval mean zero. A missing reading means we don’t know.
 
 ## Built for Kerala
