@@ -2,8 +2,9 @@
 
 I build macOS tools and experiment with Linux telemetry. My favorite debugging question is **where did that number come from?**
 
-B.Tech student at Jain University, Kochi · Kerala, India  
-[Portfolio](https://www.hariforreal.in/) · [Contact](https://www.hariforreal.in/#contact) · [LinkedIn](https://linkedin.com/in/hari456)
+B.Tech student at Jain University, Kochi · Kerala, India
+
+[![Portfolio](./buttons/portfolio.svg)](https://www.hariforreal.in/) [![Contact](./buttons/contact.svg)](https://www.hariforreal.in/#contact) [![LinkedIn](./buttons/linkedin.svg)](https://linkedin.com/in/hari456)
 
 ## Selected work
 
