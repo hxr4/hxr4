@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="40" viewBox="0 0 148 40" role="img" aria-label="Contact">
+  <rect x=".75" y=".75" width="146.5" height="38.5" rx="8" fill="#0C0E0D" stroke="#96965A" stroke-width="1.5"/>
+  <g transform="translate(12 10) scale(.83)" color="#C4C68E" fill="none" stroke="#C4C68E" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></g>
+  <text x="40" y="25" font-family="JetBrains Mono,DejaVu Sans Mono,monospace" font-size="14" font-weight="bold" fill="#F2F2E6">Contact</text>
+  <path d="M125 24l9-9m-8 0h8v8" fill="none" stroke="#C4C68E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
