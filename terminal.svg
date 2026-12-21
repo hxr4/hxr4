@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="142" viewBox="0 0 880 142" role="img" aria-label="Harinarayanan R — systems, audio, browsers">
+  <rect width="880" height="142" rx="12" fill="#0C0E0D"/>
+  <g font-family="JetBrains Mono, DejaVu Sans Mono, monospace">
+    <text x="30" y="35" font-size="17" fill="#B6BA78">hxr4@stark ~ $ whoami</text>
+    <text x="28" y="82" font-size="39" font-weight="bold" fill="#F2F2E6">Harinarayanan R</text>
+    <text x="30" y="117" font-size="18" fill="#C4C68E">systems / audio / browsers</text>
+  </g>
+  <path stroke="#43462F" stroke-dasharray="2 6" d="M535 71H851"/>
+  <path stroke="#96965A" stroke-width="3" stroke-linejoin="round" fill="none" d="M535 71h35l8-9 8 18 8-9h24l8-21 8 42 8-21h17l8-46 9 92 9-76 9 57 9-27h16l8-13 8 26 8-13h18l8-30 8 60 8-44 8 28 8-14h50"/>
+</svg>
