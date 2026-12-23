@@ -10,7 +10,7 @@ B.Tech student at Jain University, Kochi · Kerala, India
 
 ### [AudioScope](https://github.com/hxr4/AudioScope) · Swift, Core Audio
 
-How far can you follow a song from an app to your headphones? AudioScope taps individual macOS processes and labels each reading with its source and method. It even distinguishes “unknown” from [what the Mac can’t observe](https://github.com/hxr4/AudioScope#provenance).
+How far can you follow a song from an app to your headphones? AudioScope taps individual macOS processes and labels each reading with its source and method. It even distinguishes “unknown” from [what the Mac can’t observe](https://github.com/hxr4/AudioScope#provenance). [Explore a sample-rate evidence test](https://github.com/hxr4/AudioScope#where-did-the-sample-rate-change).
 
 ### [Kith](https://github.com/hxr4/kith) · Go, TCP
 
