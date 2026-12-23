@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1162" height="350" viewBox="0 0 1162 350" role="img" aria-labelledby="title desc">
   <title id="title">Homelab / logical network</title>
-  <desc id="desc">BIFROST connects ODINFORCE, the Arch workstation, ASGARD, the Debian server, and STARK, the Mac.</desc>
-  <rect width="880" height="350" rx="12" fill="#0C0E0D"/>
+  <desc id="desc">BIFROST extends the LAN shared by ODINFORCE, the Arch workstation, ASGARD, the Debian server, STARK, the Mac, and HEIMDALL, the ESP8266 watchdog.</desc>
+  <rect width="1162" height="350" rx="12" fill="#0C0E0D"/>
   <g font-family="JetBrains Mono, DejaVu Sans Mono, monospace">
     <text x="28" y="38" font-size="20" fill="#C4C68E">hxr4 ~ $ cd homelab</text>
-    <text x="852" y="38" font-size="17" text-anchor="end" fill="#B6BA78">LOGICAL NETWORK</text>
+    <text x="1134" y="38" font-size="17" text-anchor="end" fill="#B6BA78">LOGICAL NETWORK</text>
     <g fill="none" stroke="#96965A" stroke-width="2">
-      <path d="M440 137V218 M158 218V178H722V218"/>
-      <circle cx="440" cy="178" r="5" fill="#C4C68E"/>
+      <path d="M581 137V178 M158 218V178H1004V218 M440 178V218 M722 178V218"/>
+      <circle cx="581" cy="178" r="5" fill="#C4C68E"/>
     </g>
     <g text-anchor="middle">
-      <rect x="313" y="57" width="254" height="80" rx="9" fill="#22251B" stroke="#96965A"/>
-      <text x="440" y="91" font-weight="bold" font-size="25" fill="#F2F2E6">BIFROST</text>
-      <text x="440" y="119" fill="#C4C68E" font-size="19">LAN gateway</text>
+      <rect x="454" y="57" width="254" height="80" rx="9" fill="#22251B" stroke="#96965A"/>
+      <text x="581" y="91" font-weight="bold" font-size="25" fill="#F2F2E6">BIFROST</text>
+      <text x="581" y="119" fill="#C4C68E" font-size="19">Wireless extender</text>
       <g transform="translate(158 218)">
         <rect x="-127" width="254" height="108" rx="9" fill="#151813" stroke="#686C47"/>
         <text y="35" font-weight="bold" font-size="25" fill="#F2F2E6">ODINFORCE</text>
@@ -30,6 +30,12 @@
         <text y="35" font-weight="bold" font-size="25" fill="#F2F2E6">STARK</text>
         <text y="66" font-size="20" fill="#C4C68E">macOS</text>
         <text y="91" font-size="17" fill="#C9CCBF">native apps</text>
+      </g>
+      <g transform="translate(1004 218)">
+        <rect x="-127" width="254" height="108" rx="9" fill="#151813" stroke="#686C47"/>
+        <text y="35" font-weight="bold" font-size="25" fill="#F2F2E6">HEIMDALL</text>
+        <text y="66" font-size="20" fill="#C4C68E">ESP8266</text>
+        <text y="91" font-size="17" fill="#C9CCBF">network watchdog</text>
       </g>
     </g>
   </g>
