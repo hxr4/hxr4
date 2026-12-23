@@ -14,7 +14,7 @@ How far can you follow a song from an app to your headphones? AudioScope taps in
 
 ### [Kith](https://github.com/hxr4/kith) · Go, TCP
 
-Send a training job from a laptop to a paired GPU machine over the LAN. Kith checks the remote machine’s capabilities before moving files, streams logs back and verifies the outputs. The [test harness](https://github.com/hxr4/kith#development) runs two daemons over real TCP and tests crashes with `kill -9`.
+Send a training job from a laptop to a paired GPU machine over the LAN. Kith checks the remote machine’s capabilities before moving files, streams logs back and verifies the outputs. The [test harness](https://github.com/hxr4/kith#development) runs two daemons over real TCP and tests crashes with `kill -9`. [See the rejection and retry demo](https://github.com/hxr4/kith#what-moves-when-a-job-gets-rejected).
 
 ### [Forge](https://github.com/hxr4/forge_brow) · AppKit, Chromium Embedded Framework
 
